@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>织蓝 · 法律与支持</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --fg: #1a1a1a;
+      --muted: #666;
+      --border: #ddd;
+      --link: #0b57d0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --fg: #f2f2f2;
+        --muted: #aaa;
+        --border: #444;
+        --link: #8ab4f8;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.65;
+      color: var(--fg);
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    h1 { font-size: 1.75rem; margin: 0 0 0.5rem; }
+    p { font-size: 0.98rem; color: var(--muted); }
+    ul { list-style: none; padding: 0; margin: 2rem 0 0; }
+    li {
+      margin: 0 0 0.75rem;
+      padding: 1rem 1.1rem;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    a {
+      color: var(--link);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+    a:hover { text-decoration: underline; }
+    .desc { display: block; margin-top: 0.35rem; font-weight: 400; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>织蓝</h1>
+    <p>蓝牙分析工具 · 法律与支持信息（qinzhi li）</p>
+    <ul>
+      <li>
+        <a href="./privacy/">隐私政策</a>
+        <span class="desc">数据处理说明，供 App Store Connect「隐私政策 URL」使用</span>
+      </li>
+      <li>
+        <a href="./terms/">用户协议</a>
+        <span class="desc">使用条款与固件升级风险提示</span>
+      </li>
+      <li>
+        <a href="./support/">技术支持</a>
+        <span class="desc">常见问题与联系邮箱，供「技术支持 URL」使用</span>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>

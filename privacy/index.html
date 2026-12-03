@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>织蓝隐私政策</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --fg: #1a1a1a;
+      --muted: #666;
+      --border: #ddd;
+      --link: #0b57d0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --fg: #f2f2f2;
+        --muted: #aaa;
+        --border: #444;
+        --link: #8ab4f8;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.65;
+      color: var(--fg);
+      background: transparent;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    h1 { font-size: 1.75rem; margin: 0 0 0.5rem; }
+    h2 { font-size: 1.15rem; margin: 2rem 0 0.75rem; }
+    p, li { font-size: 0.98rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
+    a { color: var(--link); }
+    nav {
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+    ul { padding-left: 1.25rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="../">首页</a> ·
+      <a href="../terms/">用户协议</a> ·
+      <a href="../support/">技术支持</a>
+    </nav>
+
+    <h1>织蓝隐私政策</h1>
+    <p class="meta">
+      运营方：qinzhi li<br />
+      生效日期：2026 年 12 月 3 日<br />
+      适用于：织蓝（Zhilan）iOS 应用程序
+    </p>
+
+    <h2>1. 概述</h2>
+    <p>
+      织蓝是一款在设备本地运行的蓝牙分析与固件升级（FOTA）工具。
+      我们重视您的隐私。本政策说明织蓝如何处理与应用功能相关的信息。
+    </p>
+    <p>
+      <strong>核心原则：</strong>织蓝不要求注册账号，不用于广告追踪，不向开发者自有服务器上传您的个人数据或设备使用数据。
+    </p>
+
+    <h2>2. 我们处理哪些信息</h2>
+    <p>织蓝主要在您的 iPhone / iPad <strong>本机</strong>处理以下与功能直接相关的信息：</p>
+    <ul>
+      <li>蓝牙扫描结果中的设备名称、信号强度（RSSI）、连接状态；</li>
+      <li>已连接设备的 GATT 服务与特征信息（只读检视）；</li>
+      <li>应用内分析日志（连接事件、业务/OTA 相关收发数据的本地记录）；</li>
+      <li>协议测试与固件升级的本地操作摘要（操作历史）；</li>
+      <li>您主动选择并导入的固件文件（.fot），仅用于本机升级流程。</li>
+    </ul>
+    <p>
+      上述信息用于提供扫描连接、分析日志、GATT 检视、协议测试与固件升级等功能，不会用于画像或向第三方出售。
+    </p>
+
+    <h2>3. 我们不收集的内容</h2>
+    <ul>
+      <li>不收集姓名、电话、身份证等身份信息；</li>
+      <li>不提供账号体系，不收集登录凭证；</li>
+      <li>不进行跨 App 或跨网站的广告追踪；</li>
+      <li>不向 qinzhi li 运营的服务器自动上报使用数据、崩溃日志或分析数据（应用本身无此类上报通道）。</li>
+    </ul>
+
+    <h2>4. 权限说明</h2>
+    <ul>
+      <li>
+        <strong>蓝牙：</strong>用于扫描、连接周边设备，进行连接分析、协议测试与固件升级。
+        您可在系统设置中随时关闭对织蓝的蓝牙访问。
+      </li>
+      <li>
+        <strong>文件访问：</strong>仅在您主动选择 .fot 固件文件时，通过系统文件选择器访问您指定的文件。
+      </li>
+    </ul>
+
+    <h2>5. 本地存储</h2>
+    <p>
+      设置项（如名称过滤、设备类型、是否记录收发流量）、操作历史与分析日志等可能保存在本机
+      （例如系统 UserDefaults 或应用缓存目录）。这些数据留在您的设备上；卸载应用或在应用内清空相关内容后，相应本地数据会被删除或不再保留。
+    </p>
+
+    <h2>6. 导出与分享</h2>
+    <p>
+      若您使用「导出 / 分享」功能导出分析日志，内容将通过 iOS 系统分享面板发送到您自行选择的应用或服务。
+      该行为由您主动发起；开发者不会因此自动获得或存储被分享的内容。
+    </p>
+
+    <h2>7. 第三方组件</h2>
+    <p>
+      织蓝嵌入中科蓝讯提供的 AB_FOTA 组件，用于在本机完成与兼容设备的固件升级通信。
+      应用未集成广告 SDK、第三方统计分析 SDK。若未来引入会改变数据处理方式的第三方服务，我们将更新本政策，并在适用情况下更新 App Store「App 隐私」说明。
+    </p>
+
+    <h2>8. 儿童隐私</h2>
+    <p>
+      织蓝面向通用工具用途，不以儿童为主要服务对象，也不会故意收集儿童的个人信息。
+    </p>
+
+    <h2>9. 政策更新</h2>
+    <p>
+      我们可能适时修订本政策。重大变更时，将更新本页面的生效日期，并建议您定期查阅。
+      继续使用织蓝即表示您知悉更新后的政策内容。
+    </p>
+
+    <h2>10. 联系我们</h2>
+    <p>
+      如对本政策或织蓝的隐私实践有疑问，请联系：
+    </p>
+    <p>
+      运营方：qinzhi li<br />
+      电子邮箱：<a href="mailto:858376421@qq.com">858376421@qq.com</a>
+    </p>
+    <p class="meta">邮件主题建议注明「织蓝 · 隐私」。</p>
+  </main>
+</body>
+</html>
